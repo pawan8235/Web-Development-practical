@@ -152,7 +152,7 @@ A calculator that performs the four basic operations.
 ---
 
 ### 🚀 Practical 5: College Event Website on GitHub Pages
-**Unit 5: Web Hosting and Deployment** · [`practical5/`](style.css)(index (4).html)
+**Unit 5: Web Hosting and Deployment** · [`practical5/`](style (1).css)(index (4).html)
 
 A small multi-section event website, published online.
 
