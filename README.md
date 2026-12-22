@@ -57,7 +57,7 @@ This repository contains the complete solution of the **Web Development Laborato
 | 2 | **Unit 2** – HTML5 Web Page Development | Online Event Registration Page | Forms, input types, validation | [`practical2`](index (1).html) |
 | 3 | **Unit 3** – CSS | Responsive College Course Page | Flexbox, box model, hover, media queries | [`practical3`](index (2).html)(style.css) |
 | 4 | **Unit 4** – JavaScript Fundamentals | Interactive Simple Calculator | Functions, conditions, events, DOM | [`practical4`](index (3).html) |
-| 5 | **Unit 5** – Web Hosting and Deployment | College Event Website on GitHub Pages | Git, GitHub, deployment | [`practical5`]() |
+| 5 | **Unit 5** – Web Hosting and Deployment | College Event Website on GitHub Pages | Git, GitHub, deployment | [`practical5`](index (4).html) |
 
 ---
 
@@ -152,7 +152,7 @@ A calculator that performs the four basic operations.
 ---
 
 ### 🚀 Practical 5: College Event Website on GitHub Pages
-**Unit 5: Web Hosting and Deployment** · [`practical5/`](style.css)
+**Unit 5: Web Hosting and Deployment** · [`practical5/`](style.css)(index (4).html)
 
 A small multi-section event website, published online.
 
