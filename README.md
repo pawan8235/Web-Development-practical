@@ -124,7 +124,7 @@ A registration form for the college event **TechFest 2027**.
 ---
 
 ### 🎨 Practical 3: Responsive College Course Page
-**Unit 3: CSS** · [`practical3/index.html`](index (2).html) · [`practical3/style.css`](./practical3/style.css)
+**Unit 3: CSS** · [`practical3/index.html`](index (2).html) · [`practical3/style.css`]()
 
 A responsive page showing **B.Tech CSE, BCA and MCA** course cards.
 
