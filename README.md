@@ -227,11 +227,11 @@ After completing these practicals, I can:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Pawan Kumar Pandey**
 B.Tech CSE · Rungta International Skills University, Bhilai
 
-[![GitHub](https://img.shields.io/badge/GitHub-your--username-181717?style=flat-square&logo=github)](https://github.com/your-username)
-[![Email](https://img.shields.io/badge/Email-your.email%40example.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-pawan8235-181717?style=flat-square&logo=github)](https://github.com/your-username)
+[![Email](https://img.shields.io/badge/Email-pawan20122008@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
 ---
 
