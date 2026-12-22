@@ -54,10 +54,10 @@ This repository contains the complete solution of the **Web Development Laborato
 | # | Unit | Practical | Main Skills | Folder |
 |:-:|------|-----------|-------------|:------:|
 | 1 | **Unit 1** – HTML Fundamentals | Travel Information Webpage | Page structure, headings, lists, text formatting | [`practical1`](index.html) |
-| 2 | **Unit 2** – HTML5 Web Page Development | Online Event Registration Page | Forms, input types, validation | [`practical2`](index (1).html) |
-| 3 | **Unit 3** – CSS | Responsive College Course Page | Flexbox, box model, hover, media queries | [`practical3`](index (2).html)(style.css) |
-| 4 | **Unit 4** – JavaScript Fundamentals | Interactive Simple Calculator | Functions, conditions, events, DOM | [`practical4`](index (3).html) |
-| 5 | **Unit 5** – Web Hosting and Deployment | College Event Website on GitHub Pages | Git, GitHub, deployment | [`practical5`](index (4).html) |
+| 2 | **Unit 2** – HTML5 Web Page Development | Online Event Registration Page | Forms, input types, validation | [`practical2`](index.html) |
+| 3 | **Unit 3** – CSS | Responsive College Course Page | Flexbox, box model, hover, media queries | [`practical3`](index.html)(style.css) |
+| 4 | **Unit 4** – JavaScript Fundamentals | Interactive Simple Calculator | Functions, conditions, events, DOM | [`practical4`](index.html) |
+| 5 | **Unit 5** – Web Hosting and Deployment | College Event Website on GitHub Pages | Git, GitHub, deployment | [`practical5`](index.html) |
 
 ---
 
@@ -124,7 +124,7 @@ A registration form for the college event **TechFest 2027**.
 ---
 
 ### 🎨 Practical 3: Responsive College Course Page
-**Unit 3: CSS** · [`practical3/index.html`](index (2).html) · [`practical3/style.css`](style.css)
+**Unit 3: CSS** · [`practical3/index.html`](index.html) · [`practical3/style.css`](style.css)
 
 A responsive page showing **B.Tech CSE, BCA and MCA** course cards.
 
@@ -138,7 +138,7 @@ A responsive page showing **B.Tech CSE, BCA and MCA** course cards.
 ---
 
 ### 🧮 Practical 4: Interactive Simple Calculator
-**Unit 4: JavaScript Fundamentals** · [`practical4/index.html`](index (3).html) · [`practical4/script.js`](script.js)
+**Unit 4: JavaScript Fundamentals** · [`practical4/index.html`](index.html) · [`practical4/script.js`](script.js)
 
 A calculator that performs the four basic operations.
 
@@ -152,7 +152,7 @@ A calculator that performs the four basic operations.
 ---
 
 ### 🚀 Practical 5: College Event Website on GitHub Pages
-**Unit 5: Web Hosting and Deployment** · [`practical5/`](style (1).css)(index (4).html)
+**Unit 5: Web Hosting and Deployment** · [`practical5/`](style.css)(index.html)
 
 A small multi-section event website, published online.
 
