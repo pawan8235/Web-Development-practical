@@ -54,8 +54,8 @@ This repository contains the complete solution of the **Web Development Laborato
 | # | Unit | Practical | Main Skills | Folder |
 |:-:|------|-----------|-------------|:------:|
 | 1 | **Unit 1** – HTML Fundamentals | Travel Information Webpage | Page structure, headings, lists, text formatting | [`practical1`](index.html) |
-| 2 | **Unit 2** – HTML5 Web Page Development | Online Event Registration Page | Forms, input types, validation | [`practical2`]() |
-| 3 | **Unit 3** – CSS | Responsive College Course Page | Flexbox, box model, hover, media queries | [`practical3`](./practical3) |
+| 2 | **Unit 2** – HTML5 Web Page Development | Online Event Registration Page | Forms, input types, validation | [`practical2`](index (1).html) |
+| 3 | **Unit 3** – CSS | Responsive College Course Page | Flexbox, box model, hover, media queries | [`practical3`]() |
 | 4 | **Unit 4** – JavaScript Fundamentals | Interactive Simple Calculator | Functions, conditions, events, DOM | [`practical4`](./practical4) |
 | 5 | **Unit 5** – Web Hosting and Deployment | College Event Website on GitHub Pages | Git, GitHub, deployment | [`practical5`](./practical5) |
 
