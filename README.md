@@ -138,7 +138,7 @@ A responsive page showing **B.Tech CSE, BCA and MCA** course cards.
 ---
 
 ### 🧮 Practical 4: Interactive Simple Calculator
-**Unit 4: JavaScript Fundamentals** · [`practical4/index.html`](./practical4/index.html) · [`practical4/script.js`](./practical4/script.js)
+**Unit 4: JavaScript Fundamentals** · [`practical4/index.html`](index (3).html) · [`practical4/script.js`](./practical4/script.js)
 
 A calculator that performs the four basic operations.
 
