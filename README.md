@@ -96,7 +96,7 @@ web-dev-set-b/
 ## 🔍 Practical Details
 
 ### 🗺️ Practical 1: Travel Information Webpage
-**Unit 1: HTML Fundamentals** · [`practical1/index.html`](./practical1/index.html)
+**Unit 1: HTML Fundamentals** · [`practical1/index.html`]()
 
 A simple travel page about **Jaipur, the Pink City**.
 
@@ -110,7 +110,7 @@ A simple travel page about **Jaipur, the Pink City**.
 ---
 
 ### 📝 Practical 2: Online Event Registration Page
-**Unit 2: HTML5 Web Page Development** · [`practical2/index.html`](./practical2/index.html)
+**Unit 2: HTML5 Web Page Development** · [`practical2/index.html`](index (1).html)
 
 A registration form for the college event **TechFest 2027**.
 
